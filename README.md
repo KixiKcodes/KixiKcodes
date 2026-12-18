@@ -1,4 +1,4 @@
-<h4 align="justify">Hey there, I'm Noel. I program all kinds of stuff and also do some creative work involving music and game development. This is where you can find all of my open source projects and some of my academic work as well. Be sure to check my blog for more info!</h4>
+<h4 align="justify">Hey there, I'm Noel. I program all kinds of stuff and also do some creative work involving music and game development. This is where you can find all of my open source projects and some of my academic work as well. P.s.: KixiK is the alias I use for my music work as well, I use it here simply for consistency across my platforms/creative outputs.</h4>
 
 ### 🔧 &nbsp;My Toolbox
 
@@ -25,11 +25,10 @@ Some stuff I've done as a student I am proud of.
 ### 🧪 &nbsp;Notable Personal Projects
 
 Some of my own project ideas.
-- Project Abiogenesis (in early concept stage): My passion project.
-- [Rummikool](https://github.com/KixiKcodes/Rummikool): A CLI Rummikub solver algorithm that uses some wacky math and dymanic programming.
+- [Turing Factory](https://github.com/KixiKcodes/turingfactory): a dynamic Turing Machine simulator, editor and visualizer with a musical spin.
 - [Grimoire](https://github.com/KixiKcodes/Grimoire) (Work in Progress): My app for setting up _Blood on the Clocktower_ games easily.
-- [BotC Gamemaster](https://github.com/kixikCodes/BOTC_Gamemaster): The predecessor to Grimoire. A CLI application for setting up _Blood on the Clocktower_ games.
-- [traSH](https://github.com/KixiKcodes/traSH): A fully functional bash-like shell writen in C, instpired by the _minishell_ project from 42.
+- [miniRT](https://github.com/kixikCodes/miniRT): A basic ray tracer written in C with built-in primitive shapes, soft shadows and reflections.
+- [traSH](https://github.com/KixiKcodes/traSH): A simple bash-like shell written in C for learning purposes.
 
 ### 📊 &nbsp;Profile Statistics
 
